@@ -1,0 +1,1 @@
+import type{Metadata}from"next";export const metadata:Metadata={title:"Bibliothèque des textes juridiques",description:"Recherchez et consultez les lois, codes, décrets, arrêtés et autres textes juridiques de Côte d'Ivoire."};export default function Layout({children}:{children:React.ReactNode}){return children}

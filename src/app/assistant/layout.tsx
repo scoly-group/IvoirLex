@@ -1,0 +1,1 @@
+import type{Metadata}from"next";export const metadata:Metadata={title:"Assistant juridique",description:"Accédez à l'espace d'assistance et préparez vos recherches dans la bibliothèque juridique IvoirLex."};export default function Layout({children}:{children:React.ReactNode}){return children}
