@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, BookOpen, FileSearch, Scale, ShieldCheck } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 
@@ -50,15 +51,17 @@ export default function HomePage() {
           <div className="mx-auto w-full max-w-md">
             <div className="rounded-[2rem] border border-white/10 bg-white/[0.06] p-7 shadow-2xl backdrop-blur">
               <div className="flex aspect-square flex-col items-center justify-center rounded-[1.5rem] border border-[var(--gold)]/30 bg-gradient-to-br from-white/[0.08] to-transparent p-8 text-center">
-                <Scale size={76} strokeWidth={1.15} className="text-[var(--gold-light)]" />
-                <div className="mt-5 font-serif text-3xl font-bold tracking-[0.18em] text-[var(--gold-light)]">IVOIRLEX</div>
-                <div className="mt-4 h-px w-28 bg-[var(--gold)]" />
-                <p className="mt-4 text-xs font-semibold uppercase leading-6 tracking-[0.2em] text-slate-200">
-                  Nul n'est censé<br />ignorer la loi
-                </p>
+                <Image
+                  src="/brand/ivoirlex-logo.png"
+                  alt="Logo officiel IvoirLex — Nul n'est censé ignorer la loi"
+                  width={1200}
+                  height={1200}
+                  priority
+                  className="h-auto w-full max-w-[340px] object-contain"
+                />
               </div>
               <p className="mt-5 text-center text-xs leading-5 text-slate-400">
-                Identité officielle : logo original à intégrer dans les ressources de marque du dépôt.
+                Logo officiel fourni dans le dépôt.
               </p>
             </div>
           </div>
